@@ -5,7 +5,7 @@ event:
   start: 2026-12-11 11:25        # local time in feeds.timezone
   end: 2026-12-11 12:25
   location: 243 King Hall
-  status: confirmed              # tentative | confirmed | cancelled
+  status: cancelled              # tentative | confirmed | cancelled
 ---
 
 Join the JMU CS/IT Research Seminar with **Student Talks**.
