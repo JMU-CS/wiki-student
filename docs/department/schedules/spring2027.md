@@ -64,4 +64,22 @@
 | 482    | 1       | TTh 1420-1535 | 243  | Wang, X.    |
 | :::    | :::     | :::           | 248  | :::         |
 
+## Information Technology Courses
+
+<div class="table-filter"></div>
+
+| Course     | Section | Time          | Room | Instructors    |
+| ---------- | ------- | ------------- | ---- | -------------- |
+| 160        | 1       | TTh 1420-1535 | 336  | Belsare        |
+| 201        | 1       | TTh 1555-1710 | 336  | Hasan          |
+| 212        | 1       | TTh 0935-1050 | 2202 | Lee            |
+| 212        | 1       | TTh 0935-1050 | 2203 | TBA            | 
+| 215        | 1       | TTh 1420-1535 | 2039 | Sachdeva       |
+| 240        | 1       | TTh 0935-1050 | 2020 | Hamdan         |
+| 347        | 1       | MW 0935-1050  | 150  | Hamdan         |
+| 444        | 1       | W 1700-1800   | 1207 | Salman         |
+| 460        | 1       | TTh 1110-1225 | 2039 | Salib          |
+| 480        | 1       | MW 1350-1505  | 2039 | Salib          |
+| 480        | 2       | TTh 1245-1400 | 1203 | Sachdeva       |
+
 Note: 280-1 is 201 Intelligent Collaborative Development.
